@@ -44,4 +44,4 @@ FR21 – Show if the product is enable (M)
 
 FR22 – View store state (open or close) (M)
 
-FR23 – Cancel the order (M)
+FR23 – Cancel the order (S)
