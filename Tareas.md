@@ -1,4 +1,4 @@
-3. Requirements Prioritisation (MoSCoW)
+### ## **3. Requirements Prioritisation (MoSCoW)**
 
 FR1 – Digital store catalog (M)
 
