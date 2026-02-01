@@ -4,7 +4,7 @@
 |--------|-----------------------------|-----------------------|-----------------------|
 | Miguel | Finish the product vision  | None | Outline functional (FR) and non-functional (NFR) items |
 | Samuel  | . | None | . |
-| Juan Jose  | . | None | . |
+| Juan Jose  | Finish the product vision board | None | Break down the problem and divide the tasks between us |
 
 ## Weekly 1 – 31 Jan 2026
 
@@ -12,4 +12,4 @@
 |--------|-----------------------------|-----------------------|-----------------------|
 | Miguel | Complete requirements and put it in Github wiki  | None | Begin Deliverable 1 template and start coding  |
 | Samuel  | . | None | . |
-| Juan Jose  | . | None | . |
+| Juan Jose  | View how are we going to create the solution page and what tools we will use | None | Im going to start developing the app, using Django as the framework |
