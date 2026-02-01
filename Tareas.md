@@ -1,5 +1,19 @@
 **3. Requirements Prioritisation (MoSCoW)**
 
+| ID | Functionality / Characteristic | Priority | 
+|--------|-----------------------------|-----------------------|-----------------------|
+| FR1 | Digital store catalog  | M | 
+| FR2 | Login that stores payment information and home address | S |
+| FR3  | View real-time product availability | M |
+| FR4 | Option to choose in-store pickup or assign a delivery person for delivery | S | 
+| FR5 | More convenient payment options  | S | 
+| FR6 | Digital receipt (QR code or invoice)  | C | 
+| FR7 | Choose the payment way  | M | 
+| FR8 | View order status (Paid, ready for pickup, on the way, etc.)  | S | 
+| FR9 | Login that allows saving personal information (method pay, address, name) | S | 
+| FR10 | Login that allows editing database information and order (as a administrator)| S |
+| FR11 | View incoming orders  | M | 
+
 FR1 – Digital store catalog (M)
 
 FR2 – Login that stores payment information and home address (S)
