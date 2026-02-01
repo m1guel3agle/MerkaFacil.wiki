@@ -47,3 +47,39 @@ FR22 – View store state (open or close) (M)
 FR23 – Cancel the order (C)
 
 FR24 - Add a rewiew of the product (C)
+
+
+the digital store system shall provide the ability to display a digital catalog
+with the ability to present products
+including product name, image, price, and basic description
+for all products offered in the store.
+
+while the user is browsing the digital store catalog
+the digital store system shall provide real-time product availability information
+with the ability to indicate availability status
+for each product displayed.
+
+the digital store system shall provide the ability to select a payment method
+between available payment options
+before the payment is confirmed.
+
+the digital store system shall provide the ability to display incoming orders
+including order id, customer information, order status, and total amount
+
+the digital store system shall provide the ability to update product pricing
+with the ability to save and apply the new price
+for the selected product.
+
+the digital store system shall provide the ability to assign orders
+to a specific user or operational role
+
+the digital store system shall provide the ability to create products
+including name, price, description, availability, and image
+
+the digital store system shall provide the ability to connect to
+product, order, and inventory databases
+to store and retrieve data reliably
+
+the digital store system shall provide the ability to add, remove, and update products
+in the shopping cart
+before checkout
