@@ -20,4 +20,4 @@
 |--------|-----------------------------|-----------------------|-----------------------|
 | Miguel | Connect Django with the code of Merkafacil | None | Have half of the Delivery 1 completed  |
 | Samuel  | . | None | . |
-| Juan Jose  | I start coding in VS code and website is already functional, with working buttons. | None | Advance in Merkafacil code, upgrade frontend |
+| Juan Jose  | Start coding in VS code and website is already functional, with working buttons. | None | Advance in Merkafacil code, upgrade frontend |
