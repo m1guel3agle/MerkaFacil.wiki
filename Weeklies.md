@@ -13,3 +13,11 @@
 | Miguel | Complete requirements and put it in Github wiki  | None | Begin Deliverable 1 template and start coding  |
 | Samuel  | . | None | . |
 | Juan Jose  | View how are we going to create the solution page and what tools we will use | None | Im going to start developing the app, using Django as the framework |
+
+## Weekly 7 – Feb 2026
+
+| Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|--------|-----------------------------|-----------------------|-----------------------|
+| Miguel | Connect Django with the code of Merkafacil | None | Have half of the Delivery 1 completed  |
+| Samuel  | . | None | . |
+| Juan Jose  | I start coding in VS code and website is already functional, with working buttons. | None | Advance in Merkafacil code, upgrade frontend |
