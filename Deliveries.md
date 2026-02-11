@@ -23,4 +23,16 @@ Customers, on the other hand, may have a higher level of knowledge, since it is 
 
 - **System adaptation:** Administrative users are already used to carrying out their processes in a certain way, so changing their way of working completely may be an inconvenient process at the beginning.
 
+
+## 2.4 restrictions
+### The system will be subject to several conditions to ensure its proper operation:
+
+- **Internet connectivity:** The system must have an active internet connection, since it is an application that needs to communicate online and may depend on other APIs. For this reason, the minimum requirement for its operation is a computer with a Wi-Fi connection.
+
+- **User capacity:** The system cannot handle a large number of users at the same time, so there is a restriction on the number of people who can be connected simultaneously or stored in the database. Exceeding this limit may generate conflicts in the application and may even cause the system to crash.
+
+- **Payment gateway dependency:** Since this is an e-commerce type system, it will use a payment gateway implemented through APIs. Any issue that occurs in an electronic payment cannot be fully controlled by the system, as it depends on external services.
+
+- **System maintenance:** The maintenance of the system is limited, since it will be developed only by the students of the group, without support from an external team, which restricts the complexity of the solution that can be implemented.
+
 </details>
