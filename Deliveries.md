@@ -23,8 +23,8 @@ Customers, on the other hand, may have a higher level of knowledge, since it is 
 
 - **System adaptation:** Administrative users are already used to carrying out their processes in a certain way, so changing their way of working completely may be an inconvenient process at the beginning.
 
-# Specific requirements
-## 2. Functional Requirements
+# 2.Specific requirements
+## 2.1 Functional Requirements
 
 | ID   | Requirement | Priority |
 |------|------------|----------|
