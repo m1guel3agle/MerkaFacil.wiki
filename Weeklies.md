@@ -28,4 +28,4 @@
 |--------|-----------------------------|-----------------------|-----------------------|
 | Miguel | Complete requirements and put it in Github wiki  | None | Begin Deliverable 1 template and start coding  |
 | Samuel  | . | None | . |
-| Juan Jose  | I started developing the application, and I have completed several requirements. | I will complete all the important requirements to have the minimum completed trip  |
+| Juan Jose  | I started developing the application, and I have completed several requirements. | I had some problems with the app  |I will complete all the important requirements to have the minimum completed trip |
