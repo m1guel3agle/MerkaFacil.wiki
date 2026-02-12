@@ -1,3 +1,6 @@
+## Vision Board
+![Image](https://github.com/user-attachments/assets/9c395e04-c043-44ec-98da-9fc89e30b9b1)
+
 ## 3 Requirements Prioritisation (MoSCoW)
 
 | ID  | Functionality / Characteristic | Priority |
