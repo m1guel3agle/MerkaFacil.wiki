@@ -51,6 +51,19 @@ Customers, on the other hand, may have a higher level of knowledge, since it is 
 | FR21 | IF the user no longer wants the order THEN THE Merkafacil system COULD cancel the order IF AND ONLY IF less than 2 minutes have passed | Could |
 | FR22 | THE Merkafacil system COULD allow adding a product review | Could |
 
+## 2.2 Usability requirements
+
+| ID  | Requirement |
+|-----|------------|
+| UR1 | At least 90% of first-time users shall be able to successfully place an order (product selection, cart, and confirmation) without external assistance. |
+| UR2 | A registered user shall be able to complete a standard purchase in 2 minutes or less under normal network conditions. |
+| UR3 | The system shall allow users to identify product availability status (Available / Out of Stock) before checkout with 100% clarity. |
+| UR4 | The checkout process shall require no more than 5 user interactions to complete payment selection and order confirmation. |
+| UR5 | At least 85% of users shall rate the application as “easy to use” or higher in post-use usability evaluations. |
+
+
+ 
+
 
 ## 2.4 restrictions
 ### The system will be subject to several conditions to ensure its proper operation:
