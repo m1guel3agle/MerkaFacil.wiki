@@ -47,11 +47,12 @@ Customers, on the other hand, may have a higher level of knowledge, since it is 
 | FR15 | THE Merkafacil system SHALL PROVIDE the administrator WITH THE ABILITY TO create products and display them in the digital store | Must |
 | FR16 | THE Merkafacil system SHALL connect the database of the store | Must |
 | FR17 | THE Merkafacil system SHALL PROVIDE the users WITH THE ABILITY TO create a shopping cart | Must |
-| FR18 | THE Merkafacil system SHALL PROVIDE the users WITH THE ABILITY TO add or delete products from the shopping cart | Must |
-| FR19 | THE Merkafacil system SHALL see if the product is enabled at that moment | Must |
-| FR20 | THE Merkafacil system SHALL show the state of the store (Open or Closed) | Must |
-| FR21 | IF the user no longer wants the order THEN THE Merkafacil system COULD cancel the order IF AND ONLY IF less than 2 minutes have passed | Could |
-| FR22 | THE Merkafacil system COULD allow adding a product review | Could |
+| FR18 | THE Merkafacil system SHALL PROVIDE the users WITH THE ABILITY TO add products from the shopping cart | Must |
+| FR19 | THE Merkafacil system SHALL PROVIDE the users WITH THE ABILITY TO delete products from the shopping cart | Must |
+| FR20 | THE Merkafacil system SHALL see if the product is enabled at that moment | Must |
+| FR21 | THE Merkafacil system SHALL show the state of the store (Open or Closed) | Must |
+| FR22 | IF the user no longer wants the order THEN THE Merkafacil system COULD cancel the order IF AND ONLY IF less than 2 minutes have passed | Could |
+| FR23 | THE Merkafacil system COULD allow adding a product review | Could |
 
 ### 2.2 Usability requirements
 
