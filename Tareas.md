@@ -1,7 +1,7 @@
-## 1. Vision Board
+# 1. Vision Board
 ![Image](https://github.com/user-attachments/assets/9c395e04-c043-44ec-98da-9fc89e30b9b1)
 
-## 2. Requirements Prioritisation (MoSCoW)
+# 2. Requirements Prioritisation (MoSCoW)
 
 | ID  | Functionality / Characteristic | Priority |
 |-----|--------------------------------|----------|
@@ -30,19 +30,19 @@
 | FR23 | Cancel the order | C |
 | FR24 | Add a rewiew of the product | C |
 
-## 3. Elevetor Pitch
+# 3. Elevetor Pitch
 
-# Miembros del Equipo:
+### Miembros del Equipo:
 
 Somos un equipo de estudiantes de Ingeniería de Sistemas interesados en aplicar soluciones tecnológicas a problemas reales del comercio local. Somos Juan Jose Montoya, Miguel Aguilar y Samuel Orozco
 
-# Problema / Oportunidad / Necesidad:
+### Problema / Oportunidad / Necesidad:
 
 Actualmente, muchas tiendas de barrio gestionan sus ventas y su inventario de manera manual. Esto genera desorganización, errores en los pedidos, sobrecarga de trabajo para los empleados y poca visibilidad del stock disponible.
 
 Además, los clientes no siempre saben si un producto está disponible o si la tienda está abierta, lo que puede generar pérdida de tiempo y una experiencia poco eficiente. Existe una oportunidad clara de digitalizar estos procesos mediante una solución simple y accesible.
 
-# Solución Propuesta (Valor Propuesto):
+### Solución Propuesta (Valor Propuesto):
 
 MerkaFacil es una aplicación web diseñada para ayudar a las tiendas de barrio a organizar sus ventas y gestionar su inventario de forma digital.
 
@@ -50,6 +50,6 @@ La plataforma permite a los clientes visualizar un catálogo digital con disponi
 
 A diferencia de sistemas más complejos o costosos, MerkaFacil está pensada específicamente para pequeños comercios, con una interfaz sencilla y fácil de usar, incluso para usuarios con conocimientos técnicos básicos.
 
-# Estado del Proyecto:
+### Estado del Proyecto:
 
 Actualmente, el proyecto se encuentra en fase de desarrollo. Ya hemos venido implementando en el backned con Django y en el diseño de la interfaz web, ya tenemos como va a quedar organizada su base de datos y la arquitectura del sistema 
