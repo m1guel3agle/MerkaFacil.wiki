@@ -4,7 +4,54 @@
 # Deliverable 1 - Merkafacil (Project definition and Software Requirements Specification)
 ## 1. Introduction
 ### 1.1 Product perspective
+
+Merkafacil is a lightweight web-based e-commerce application designed to support neighborhood stores in organizing their sales processes and managing product stock digitally. The system aims to reduce operational overload by allowing customers to place orders online while administrators manage products, prices, and incoming orders efficiently.
+
+The application will be developed using Django (Python) as the backend framework, SQLite as the database engine, and HTML/CSS for the user interface. The system will operate as a web platform accessible through modern browsers.
+
+The platform will be used by two main types of users:
+
+Administrative users: store owners, cashiers, and delivery personnel who manage products, orders, and store information.
+
+Customers: individuals who browse the digital catalog, check product availability, create a shopping cart, and place orders.
+
+Since many store administrators may have limited technical knowledge, the system will prioritize simple and user-friendly interfaces. Customers are expected to have basic familiarity with websites or mobile applications.
+
+The system operates under the following constraints:
+
+Requires internet connection (Wi-Fi).
+
+Supports approximately up to 30 concurrent users.
+
+Depends on external payment gateway APIs for electronic payments.
+
+Must comply with data protection and e-commerce regulations.
+
+Uses SQLite as a lightweight database solution for small-scale stores.
+
 ### 1.2 Product funtions
+
+* Display a digital product catalog with real-time stock availability.
+
+* Allow users to register, log in, and store personal information.
+
+* Enable customers to create and manage a shopping cart.
+
+* Allow customers to place orders and select payment methods (cash or credit card).
+
+* Show store status (Open or Closed).
+
+* Provide order status tracking (Paid, Ready for pickup, On the way, Completed).
+
+* Allow administrators to create, edit, and manage products.
+
+* Enable administrators to edit product prices and stock.
+
+* Allow cashiers to view incoming orders and update their status.
+
+* Provide optional features such as digital receipts, order cancellation (within time limit), and product reviews.
+
+
 ### 1.3 User characteristics
 
 The users who will use the application range from administrators to customers. The administrative sector is made up of those individuals who manage the information and keep it in constant flow, for example the store owner, the cashier, or the delivery person. On the other hand, the customer is anyone who consumes the store’s products.
