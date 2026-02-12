@@ -1,8 +1,9 @@
 <details>
 <summary><strong>Deliverable 1 – Project Definition</strong></summary>
 
-# Introduction
-## 1.3 User characteristics
+# Deliverable 1 - Merkafacil (Project definition and Software Requirements Specification)
+## Introduction
+### 1.3 User characteristics
 
 The users who will use the application range from administrators to customers. The administrative sector is made up of those individuals who manage the information and keep it in constant flow, for example the store owner, the cashier, or the delivery person. On the other hand, the customer is anyone who consumes the store’s products.
 
@@ -10,7 +11,7 @@ In many cases, the owners or the people in charge of the store usually have an i
 
 Customers, on the other hand, may have a higher level of knowledge, since it is expected that many young people will interact with the platform, especially those who do not find it very appealing to go to a store and choose products in person. At the very least, they are expected to be familiar with the basic use of websites and mobile apps. These users will use the system to view the store status, see the available products, and create a shopping cart that stores the selected items.
 
-## 1.4 Limitations
+### 1.4 Limitations
 
 - **Hardware limitations:** Not all stores have equipment that meets current requirements to ensure the performance of the application. In addition, the Wi-Fi network may not be very stable, which can affect the arrival of orders.
 
@@ -22,8 +23,8 @@ Customers, on the other hand, may have a higher level of knowledge, since it is 
 
 - **System adaptation:** Administrative users are already used to carrying out their processes in a certain way, so changing their way of working completely may be an inconvenient process at the beginning.
 
-# 2.Specific requirements
-## 2.1 Functional Requirements
+## 2.Specific requirements
+### 2.1 Functional Requirements
 
 | ID   | Requirement | Priority |
 |------|------------|----------|
@@ -50,7 +51,7 @@ Customers, on the other hand, may have a higher level of knowledge, since it is 
 | FR21 | IF the user no longer wants the order THEN THE Merkafacil system COULD cancel the order IF AND ONLY IF less than 2 minutes have passed | Could |
 | FR22 | THE Merkafacil system COULD allow adding a product review | Could |
 
-## 2.2 Usability requirements
+### 2.2 Usability requirements
 
 | ID  | Requirement |
 |-----|------------|
@@ -60,7 +61,7 @@ Customers, on the other hand, may have a higher level of knowledge, since it is 
 | UR4 | The checkout process shall require no more than 5 user interactions to complete payment selection and order confirmation. |
 | UR5 | At least 85% of users shall rate the application as “easy to use” or higher in post-use usability evaluations. |
 
-## 2.3 Logical database requirements
+### 2.3 Logical database requirements
 
 | ID      | Requirement |
 |---------|------------|
@@ -71,7 +72,7 @@ Customers, on the other hand, may have a higher level of knowledge, since it is 
 | LDR-05  |  Stock quantity shall not allow negative values; database-level constraint required. |
 
 
-## 2.4 restrictions
+### 2.4 restrictions
 ### The system will be subject to several conditions to ensure its proper operation:
 
 - **Internet connectivity:** The system must have an active internet connection, since it is an application that needs to communicate online and may depend on other APIs. For this reason, the minimum requirement for its operation is a computer with a Wi-Fi connection.
