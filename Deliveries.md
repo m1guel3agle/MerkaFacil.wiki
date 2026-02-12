@@ -57,12 +57,19 @@ Customers, on the other hand, may have a higher level of knowledge, since it is 
 |-----|------------|
 | UR1 | At least 90% of first-time users shall be able to successfully place an order (product selection, cart, and confirmation) without external assistance. |
 | UR2 | A registered user shall be able to complete a standard purchase in 2 minutes or less under normal network conditions. |
-| UR3 | The system shall allow users to identify product availability status (Available / Out of Stock) before checkout with 100% clarity. |
+| UR3 | The system shall maintain a user error recovery rate of at least 90% (users can correct mistakes without abandoning the order). |
 | UR4 | The checkout process shall require no more than 5 user interactions to complete payment selection and order confirmation. |
 | UR5 | At least 85% of users shall rate the application as “easy to use” or higher in post-use usability evaluations. |
 
+## 2.3 Logical database requirements
 
- 
+| ID      | Requirement |
+|---------|------------|
+| LDR-01  | A User shall have id (PK), username (max_length=50, unique), password (encrypted), phone_number (max_length=15), and address (max_length=150). |
+| LDR-02  | A Product shall have id (PK), name (max_length=100), description (max_length=250), price (decimal > 0), stock_quantity (integer ≥ 0), and availability_status (Available / Out_of_Stock). |
+| LDR-03  | An Order shall have id (PK), user_id (FK → User), order_date (timestamp), status (Pending, Paid, Ready_for_Pickup, On_the_Way, Completed, Cancelled), and total_amount (decimal ≥ 0). |
+| LDR-04  | An OrderDetail shall store id (PK), order_id (FK → Order), product_id (FK → Product), quantity (integer > 0), and subtotal (decimal ≥ 0). |
+| LDR-05  |  Stock quantity shall not allow negative values; database-level constraint required. |
 
 
 ## 2.4 restrictions
