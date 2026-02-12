@@ -3,6 +3,7 @@
 <details>
 <summary><strong>Deliverable 1 – Project Definition</strong></summary>
 
+# Introduction
 ## 1.3 User characteristics
 
 The users who will use the application range from administrators to customers. The administrative sector is made up of those individuals who manage the information and keep it in constant flow, for example the store owner, the cashier, or the delivery person. On the other hand, the customer is anyone who consumes the store’s products.
