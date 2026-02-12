@@ -73,7 +73,7 @@ Customers, on the other hand, may have a higher level of knowledge, since it is 
 
 
 ### 2.4 restrictions
-### The system will be subject to several conditions to ensure its proper operation:
+- The system will be subject to several conditions to ensure its proper operation:
 
 - **Internet connectivity:** The system must have an active internet connection, since it is an application that needs to communicate online and may depend on other APIs. For this reason, the minimum requirement for its operation is a computer with a Wi-Fi connection.
 
