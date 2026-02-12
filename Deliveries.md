@@ -1,8 +1,10 @@
 <details>
-<summary><strong>Deliverable 1 – Project Definition</strong></summary>
+<summary><strong>Deliverable 1: Project definition and Software Requirements Specification</strong></summary>
 
 # Deliverable 1 - Merkafacil (Project definition and Software Requirements Specification)
 ## 1. Introduction
+### 1.1 Product perspective
+### 1.2 Product funtions
 ### 1.3 User characteristics
 
 The users who will use the application range from administrators to customers. The administrative sector is made up of those individuals who manage the information and keep it in constant flow, for example the store owner, the cashier, or the delivery person. On the other hand, the customer is anyone who consumes the store’s products.
@@ -73,7 +75,7 @@ Customers, on the other hand, may have a higher level of knowledge, since it is 
 
 
 ### 2.4 restrictions
-- The system will be subject to several conditions to ensure its proper operation:
+The system will be subject to several conditions to ensure its proper operation:
 
 - **Internet connectivity:** The system must have an active internet connection, since it is an application that needs to communicate online and may depend on other APIs. For this reason, the minimum requirement for its operation is a computer with a Wi-Fi connection.
 
