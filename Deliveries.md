@@ -118,6 +118,6 @@ The system will be subject to several conditions to ensure its proper operation:
 
 </details>
 
-## Video
+## 3. Video
 
 https://youtu.be/Yp9dk1rSh_I?feature=shared
