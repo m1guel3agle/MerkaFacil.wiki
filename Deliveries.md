@@ -67,14 +67,14 @@ Customers, on the other hand, may have a higher level of knowledge, since it is 
 | FR5  | IF the store has different payment options THEN THE Merkafacil system SHOULD PROVIDE the user WITH THE ABILITY TO choose BETWEEN cash AND credit card | Should |
 | FR6  | THE Merkafacil system COULD provide the user with a digital receipt | Could |
 | FR7  | WHILE the user waits for the order THE Merkafacil system SHOULD give the order status| Should |
-| FR8  | IF a user accesses an account THEN THE Merkafacil system SHOULD store users personal information  | Should |
+| FR8  | IF a user creates an account THEN THE Merkafacil system SHOULD store users personal information  | Should |
 | FR9  | THE Merkafacil system SHOULD edit the database as a developer | Should |
 | FR10 | IF new orders are placed in the digital store THEN THE Merkafacil system SHALL allow the cashier to view incoming orders | Must |
 | FR11 | IF the order is already done THEN THE Merkafacil system SHOULD allow the cashier to change the status of the order | Should |
-| FR12 | THE Merkafacil system SHOULD provide the client WITH THE ABILITY TO request delivery within 2 minutes | Should |
+| FR12 | THE Merkafacil system SHOULD PROVIDE the client WITH THE ABILITY TO request delivery within 2 minutes | Should |
 | FR13 | THE Merkafacil system SHALL PROVIDE the administrator WITH THE ABILITY TO edit product prices | Must |
 | FR14 | THE Merkafacil system SHALL PROVIDE the user WITH THE ABILITY TO request an order to the store | Must |
-| FR15 | THE Merkafacil system SHALL PROVIDE the administrator WITH THE ABILITY TO create products and display them in the digital store | Must |
+| FR15 | THE Merkafacil system SHALL PROVIDE the administrator WITH THE ABILITY TO create a new product  | Must |
 | FR16 | THE Merkafacil system SHALL connect the database of the store | Must |
 | FR17 | THE Merkafacil system SHALL PROVIDE the users WITH THE ABILITY TO create a shopping cart | Must |
 | FR18 | THE Merkafacil system SHALL PROVIDE the users WITH THE ABILITY TO add products from the shopping cart | Must |
