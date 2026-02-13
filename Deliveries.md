@@ -117,3 +117,7 @@ The system will be subject to several conditions to ensure its proper operation:
 - **System maintenance:** The maintenance of the system is limited, since it will be developed only by the students of the group, without support from an external team, which restricts the complexity of the solution that can be implemented.
 
 </details>
+
+## Video
+
+https://youtu.be/Yp9dk1rSh_I?feature=shared
