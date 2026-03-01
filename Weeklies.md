@@ -29,3 +29,19 @@
 | Miguel | Complete requirements and put it in Github wiki  | None | Begin Deliverable 1 template and start coding  |
 | Samuel  | . | None | . |
 | Juan Jose  | I started developing the application, and I have completed several requirements. | I had some problems with the app  |I will complete all the important requirements to have the minimum completed trip |
+
+## Weekly 5 – 21 Feb 2026
+
+| Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|--------|-----------------------------|-----------------------|-----------------------|
+| Miguel | Complete requirements and put it in Github wiki  | None | Begin Deliverable 1 template and start coding  |
+| Samuel  | . | None | . |
+| Juan Jose  | I started developing the application, and I have completed several requirements. | I had some problems with the app  |I will complete all the important requirements to have the minimum completed trip |
+
+## Weekly 6 – 1 Mar 2026
+
+| Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|--------|-----------------------------|-----------------------|-----------------------|
+| Miguel | Complete requirements and put it in Github wiki  | None | Begin Deliverable 1 template and start coding  |
+| Samuel  | . | None | . |
+| Juan Jose  | I started developing the application, and I have completed several requirements. | I had some problems with the app  |I will complete all the important requirements to have the minimum completed trip |
