@@ -34,22 +34,22 @@
 
 | Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------|-----------------------------|-----------------------|-----------------------|
-| Miguel | Complete requirements and put it in Github wiki  | None | Begin Deliverable 1 template and start coding  |
+| Miguel | Practice for the elevator pitch and present the delivery 1  | None | Start requeriments for the Sprint 2  |
 | Samuel  | Present our Sprint 1  | None | Planning and organizing our sprint 2 |
-| Juan Jose  | I started developing the application, and I have completed several requirements. | I had some problems with the app  |I will complete all the important requirements to have the minimum completed trip |
+| Juan Jose  | Correct some mistakes of the Sprint 1 | None | Discuss who will handle which Sprint 2 requirements. |
 
 ## Weekly 6 – 1 Mar 2026
 
 | Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------|-----------------------------|-----------------------|-----------------------|
-| Miguel | Complete requirements and put it in Github wiki  | None | Begin Deliverable 1 template and start coding  |
+| Miguel | Make some changes that the teacher tell us to correct of the sprint 1  | None | Begin Deliverable 1 template and start coding  |
 | Samuel  | Correct the requirements in the backlog and wiki | None | Start coding the requirements for sprint 2 |
-| Juan Jose  | I started developing the application, and I have completed several requirements. | I had some problems with the app  |I will complete all the important requirements to have the minimum completed trip |
+| Juan Jose  | I started developing the application, and I have completed several requirements. |  |
 
 ## Weekly 7 – 7 Mar 2026
 
 | Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------|-----------------------------|-----------------------|-----------------------|
-| Miguel | Complete requirements and put it in Github wiki  | None | Begin Deliverable 1 template and start coding  |
+| Miguel | Finish the diagrams in class and put it in the Activities wiki | None | Complete the Delivery 2 and practice to present in class |
 | Samuel  | Made diferent diagrams | None | Finish the delivereable 2 |
-| Juan Jose  | I started developing the application, and I have completed several requirements. | I had some problems with the app  |I will complete all the important requirements to have the minimum completed trip |
+| Juan Jose  | Advance in coding the requeriments of the Sprint 2 | None | Made the diagrams correctly to present in the Delivery 2 |
