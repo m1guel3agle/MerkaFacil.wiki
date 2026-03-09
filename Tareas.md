@@ -54,14 +54,15 @@ A diferencia de sistemas más complejos o costosos, MerkaFacil está pensada esp
 
 Actualmente, el proyecto se encuentra en fase de desarrollo. Ya hemos venido implementando en el backned con Django y en el diseño de la interfaz web, ya tenemos como va a quedar organizada su base de datos y la arquitectura del sistema 
 
-# Diagrams
+# 3. Diagrams
 
+## 3.1  Deployment Diagram
 ![Image](https://github.com/user-attachments/assets/ad5ea1a1-2ea2-4203-b1f1-3867d14b767c)
 
-
+## 3.2 Component Diagram
 
 ![Image](https://github.com/user-attachments/assets/aa05045b-691b-4e32-a05b-be2ba79a25e5)
 
-
+## Data Model
 
 ![Image](https://github.com/user-attachments/assets/a717b69b-4db4-436a-9080-a2079d3a9101)
