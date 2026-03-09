@@ -61,3 +61,7 @@ Actualmente, el proyecto se encuentra en fase de desarrollo. Ya hemos venido imp
 
 
 ![Image](https://github.com/user-attachments/assets/aa05045b-691b-4e32-a05b-be2ba79a25e5)
+
+
+
+![Image](https://github.com/user-attachments/assets/a717b69b-4db4-436a-9080-a2079d3a9101)
