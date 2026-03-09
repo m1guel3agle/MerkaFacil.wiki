@@ -44,7 +44,7 @@
 |--------|-----------------------------|-----------------------|-----------------------|
 | Miguel | Make some changes that the teacher tell us to correct of the sprint 1  | None | Begin Deliverable 1 template and start coding  |
 | Samuel  | Correct the requirements in the backlog and wiki | None | Start coding the requirements for sprint 2 |
-| Juan Jose  | I started developing the application, and I have completed several requirements. |  |
+| Juan Jose  | Fix the button of about in the applicattion | None | I start coding and putting news commits  |
 
 ## Weekly 7 – 7 Mar 2026
 
