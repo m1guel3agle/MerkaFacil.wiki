@@ -60,4 +60,4 @@
 |--------|-----------------------------|-----------------------|-----------------------|
 | Miguel | Complete all the Delivery 2 and correct some mistakes of the code  | The cart doesn't appear when someone add a product | Practice to present in class the delivery 2 |
 | Samuel  | Made diferent diagrams | None | Finish the delivereable 2 |
-| Juan Jose  | Advance in coding the requeriments of the Sprint 2 | None | Made the diagrams correctly to present in the Delivery 2 |
+| Juan Jose  | Finish correctly Delivery 2 and the application web works correctly | None | Planning Sprint 3 |
