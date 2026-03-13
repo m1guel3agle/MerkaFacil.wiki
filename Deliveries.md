@@ -147,3 +147,14 @@ Brief description.
 ### 1.3 Data Model
 <img width="838" height="356" alt="image" src="https://github.com/user-attachments/assets/59346009-f30d-4713-a446-0bbb654a0883" />
 
+## 2. Mockups
+
+
+## 3. Repository 
+
+## 4. Video
+
+## 5. Project Management 
+
+[text](https://github.com/m1guel3agle/MerkaFacil/wiki/Weeklies)
+
