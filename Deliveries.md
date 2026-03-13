@@ -130,6 +130,16 @@ https://youtu.be/Yp9dk1rSh_I?feature=shared
 ### 1.1 Deployment Diagram
 <img width="1097" height="479" alt="image" src="https://github.com/user-attachments/assets/9205af19-6197-4808-9189-6b3637b17368" />
 
+Brief description.
+
+Users on PC access the app via HTTP.
+The Django project runs on a Linux VM (GCP).
+OS tools: Python, pip, git.
+Project deps from requirements.txt: Django, Stripe, matplotlib.
+Apps: productos, carrito, core.
+DB: SQLite3.
+External over HTTP: Bootstrap (UI) and Whatsapp (API).
+
 ### 1.2 Component Diagram
 <img width="969" height="438" alt="image" src="https://github.com/user-attachments/assets/67564bd7-ecbf-440a-8780-3521ffb8dd1d" />
 
