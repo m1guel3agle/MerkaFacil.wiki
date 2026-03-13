@@ -59,5 +59,5 @@
 | Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------|-----------------------------|-----------------------|-----------------------|
 | Miguel | Complete all the Delivery 2 and correct some mistakes of the code  | The cart doesn't appear when someone add a product | Practice to present in class the delivery 2 |
-| Samuel  | Made diferent diagrams | None | Finish the delivereable 2 |
+| Samuel  |  | None |  |
 | Juan Jose  | Finish correctly Delivery 2 and the application web works correctly | None | Planning Sprint 3 |
