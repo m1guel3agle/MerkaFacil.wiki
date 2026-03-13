@@ -156,5 +156,5 @@ Brief description.
 
 ## 5. Project Management 
 
-[text](url) https://github.com/m1guel3agle/MerkaFacil/wiki/Weeklies
+[--](url) https://github.com/m1guel3agle/MerkaFacil/wiki/Weeklies
 
