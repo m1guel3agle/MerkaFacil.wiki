@@ -125,3 +125,6 @@ https://youtu.be/Yp9dk1rSh_I?feature=shared
 <details>
 <summary><strong>Deliverable 2: Solution design + Functionality preview</strong></summary>
 
+## 1. Architecture & Data
+### 1.2 Component Diagram
+<img width="969" height="438" alt="image" src="https://github.com/user-attachments/assets/67564bd7-ecbf-440a-8780-3521ffb8dd1d" />
