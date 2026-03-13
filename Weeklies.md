@@ -53,3 +53,11 @@
 | Miguel | Finish the diagrams in class and put it in the Activities wiki | None | Complete the Delivery 2 and practice to present in class |
 | Samuel  | Made diferent diagrams | None | Finish the delivereable 2 |
 | Juan Jose  | Advance in coding the requeriments of the Sprint 2 | None | Made the diagrams correctly to present in the Delivery 2 |
+
+## Weekly 8 – 12 Mar 2026
+
+| Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|--------|-----------------------------|-----------------------|-----------------------|
+| Miguel | Complete all the Delivery 2 and correct some mistakes of the code  | The cart doesn't appear when someone add a product | Practice to present in class the delivery 2 |
+| Samuel  | Made diferent diagrams | None | Finish the delivereable 2 |
+| Juan Jose  | Advance in coding the requeriments of the Sprint 2 | None | Made the diagrams correctly to present in the Delivery 2 |
