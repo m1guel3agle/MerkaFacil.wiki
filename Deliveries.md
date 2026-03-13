@@ -128,8 +128,7 @@ https://youtu.be/Yp9dk1rSh_I?feature=shared
 ## 1. Architecture & Data
 
 ### 1.1 Deployment Diagram
-<img width="1446" height="706" alt="image" src="https://github.com/user-attachments/assets/ba629331-45c9-4e8e-8b1c-b9e2dbe459cf" />
-
+<img width="1097" height="479" alt="image" src="https://github.com/user-attachments/assets/9205af19-6197-4808-9189-6b3637b17368" />
 
 ### 1.2 Component Diagram
 <img width="969" height="438" alt="image" src="https://github.com/user-attachments/assets/67564bd7-ecbf-440a-8780-3521ffb8dd1d" />
