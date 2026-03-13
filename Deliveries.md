@@ -149,9 +149,14 @@ Brief description.
 
 ## 2. Mockups
 
-<img width="700" height="600" alt="1 png" src="https://github.com/user-attachments/assets/a7f8d77b-7031-4a15-b32e-6416d32a82a9" />
-<img width="700" height="600" alt="2 png" src="https://github.com/user-attachments/assets/7fa7c9cc-bbca-4b11-aea6-17afa21c10a8" />
-<img width="700" height="600" alt="3 png" src="https://github.com/user-attachments/assets/30fb449f-60da-4544-bcde-b6ca54c7b9ba" />
+<img width="800" height="600" alt="1 png" src="https://github.com/user-attachments/assets/a7f8d77b-7031-4a15-b32e-6416d32a82a9" />
+<img width="800" height="600" alt="2 png" src="https://github.com/user-attachments/assets/7fa7c9cc-bbca-4b11-aea6-17afa21c10a8" />
+<img width="800" height="600" alt="3 png" src="https://github.com/user-attachments/assets/30fb449f-60da-4544-bcde-b6ca54c7b9ba" />
+
+**Views:**
+- home
+- carrito de compras
+- pedidos
 
 ## 3. Repository 
 
