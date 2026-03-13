@@ -1,4 +1,4 @@
-## <details>
+<details>
 <summary><strong>Deliverable 1: Project definition and Software Requirements Specification</strong></summary>
 
 # Deliverable 1 - Merkafacil (Project definition and Software Requirements Specification)
