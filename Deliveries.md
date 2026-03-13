@@ -123,5 +123,5 @@ https://youtu.be/Yp9dk1rSh_I?feature=shared
 </details>
 
 <details>
-<summary><strong>Deliverable 2: Project definition and Software Requirements Specification</strong></summary>
+<summary><strong>Deliverable 2: Solution design + Functionality preview</strong></summary>
 
