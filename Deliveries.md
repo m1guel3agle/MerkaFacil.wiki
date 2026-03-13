@@ -1,4 +1,4 @@
-<details>
+## ## <details>
 <summary><strong>Deliverable 1: Project definition and Software Requirements Specification</strong></summary>
 
 # Deliverable 1 - Merkafacil (Project definition and Software Requirements Specification)
@@ -149,6 +149,11 @@ Brief description.
 
 ## 2. Mockups
 
+<img width="797" height="563" alt="1 png" src="https://github.com/user-attachments/assets/a7f8d77b-7031-4a15-b32e-6416d32a82a9" />
+<img width="970" height="735" alt="2 png" src="https://github.com/user-attachments/assets/7fa7c9cc-bbca-4b11-aea6-17afa21c10a8" />
+<img width="970" height="735" alt="2 png" src="https://github.com/user-attachments/assets/7fa7c9cc-bbca-4b11-aea6-17afa21c10a8" />
+<img width="805" height="572" alt="3 png" src="https://github.com/user-attachments/assets/30fb449f-60da-4544-bcde-b6ca54c7b9ba" />
+<img width="805" height="572" alt="3 png" src="https://github.com/user-attachments/assets/30fb449f-60da-4544-bcde-b6ca54c7b9ba" />
 
 ## 3. Repository 
 
