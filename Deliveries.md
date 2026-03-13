@@ -130,6 +130,7 @@ https://youtu.be/Yp9dk1rSh_I?feature=shared
 ### 1.1 Deployment Diagram
 <img width="1097" height="479" alt="image" src="https://github.com/user-attachments/assets/9205af19-6197-4808-9189-6b3637b17368" />
 
+
 Brief description.
 
 Users on PC access the app via HTTP.
