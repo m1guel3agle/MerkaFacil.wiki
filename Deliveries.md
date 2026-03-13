@@ -126,9 +126,13 @@ https://youtu.be/Yp9dk1rSh_I?feature=shared
 <summary><strong>Deliverable 2: Solution design + Functionality preview</strong></summary>
 
 ## 1. Architecture & Data
+
+### 1.1 Deployment Diagram
+<img width="1373" height="690" alt="image" src="https://github.com/user-attachments/assets/10eaf9c9-dbfb-4b6b-a04d-1977832b2dcc" />
+
 ### 1.2 Component Diagram
 <img width="969" height="438" alt="image" src="https://github.com/user-attachments/assets/67564bd7-ecbf-440a-8780-3521ffb8dd1d" />
 
-###1.3 Data model
+### 1.3 Data model
 <img width="838" height="356" alt="image" src="https://github.com/user-attachments/assets/59346009-f30d-4713-a446-0bbb654a0883" />
 
