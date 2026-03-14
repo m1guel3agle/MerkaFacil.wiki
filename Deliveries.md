@@ -177,6 +177,8 @@ Similarly, we manage three tables where all the information will be displayed. W
 
 ## 4. Video
 
+[Video](url) https://www.youtube.com/watch?v=r373aXvDCMc
+
 ## 5. Project Management 
 
 [--](url) https://github.com/m1guel3agle/MerkaFacil/wiki/Weeklies
