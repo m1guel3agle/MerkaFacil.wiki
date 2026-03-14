@@ -148,15 +148,15 @@ Brief description.
 <img width="838" height="356" alt="image" src="https://github.com/user-attachments/assets/59346009-f30d-4713-a446-0bbb654a0883" />
 
 ## 2. Mockups
-###Carrito de compras
+### Carrito de compras
 
 <img width="800" height="600" alt="1 png" src="https://github.com/user-attachments/assets/a7f8d77b-7031-4a15-b32e-6416d32a82a9" />
 
-###Pedidos
+### Pedidos
 
 <img width="800" height="600" alt="2 png" src="https://github.com/user-attachments/assets/7fa7c9cc-bbca-4b11-aea6-17afa21c10a8" />
 
-###Home
+### Home
 
 <img width="800" height="600" alt="3 png" src="https://github.com/user-attachments/assets/30fb449f-60da-4544-bcde-b6ca54c7b9ba" />
 
