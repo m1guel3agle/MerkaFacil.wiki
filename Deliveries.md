@@ -142,11 +142,13 @@ Brief description.
 * External over HTTP: Bootstrap (UI) and Whatsapp (API).
 
 ### 1.2 Component Diagram
-<img width="969" height="438" alt="image" src="https://github.com/user-attachments/assets/67564bd7-ecbf-440a-8780-3521ffb8dd1d" />
+<img width="1095" height="533" alt="image" src="https://github.com/user-attachments/assets/b9c25885-8e4f-437a-a600-31ad9e699ba5" />
+Our component diagram includes our three main apps, which will fulfill most of the functional requirements we proposed. Our products app handles everything related to the items in the store; in views.py of this app, we have the function to view the product catalog. In our cart app, we handle all the logic used when adding, removing, and viewing the shopping cart. And in the core app, we handle all the main functions that we don't consider important to associate with anything else.
 
 ### 1.3 Data Model
 <img width="838" height="356" alt="image" src="https://github.com/user-attachments/assets/59346009-f30d-4713-a446-0bbb654a0883" />
 
+Similarly, we manage three tables where all the information will be displayed. We have the user table, which will contain data for both administrators and customers, since both will have the same access on the site. However, only those with superuser privileges can access database information such as product prices, stock levels, user accounts, and the option to indicate whether the store is open or closed. We have the product table, which represents the products displayed on the screen, including stock levels, prices, and images. Finally, there's the order table, which helps us identify orders placed with the store in real time. Each person has a shopping cart, and the items in the cart will be included in an order.
 ## 2. Mockups
 ### Carrito de compras
 
