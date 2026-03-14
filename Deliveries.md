@@ -169,7 +169,7 @@ Brief description.
 
 - **Links:**
 - Repo: https://github.com/m1guel3agle/MerkaFacil
-- ** Branch:**
+- **Branch:**
 - default branch: main 
 
 ## 4. Video
