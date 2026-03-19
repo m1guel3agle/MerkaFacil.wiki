@@ -142,7 +142,7 @@ Brief description.
 * External over HTTP: Bootstrap (UI) and Whatsapp (API).
 
 ### 1.2 Component Diagram
-<img width="931" height="494" alt="image" src="https://github.com/user-attachments/assets/22498e0d-e7ba-488c-a8fe-6b39651f2718" />
+<img width="971" height="525" alt="image" src="https://github.com/user-attachments/assets/30324b85-da29-41f4-9c74-d7afc1d258be" />
 Our component diagram includes our three main apps, which will fulfill most of the functional requirements we proposed. Our products app handles everything related to the items in the store; in views.py of this app, we have the function to view the product catalog. In our cart app, we handle all the logic used when adding, removing, and viewing the shopping cart. And in the core app, we handle all the main functions that we don't consider important to associate with anything else.
 
 ### 1.3 Data Model
