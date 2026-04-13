@@ -66,3 +66,8 @@ Actualmente, el proyecto se encuentra en fase de desarrollo. Ya hemos venido imp
 ## Data Model
 
 ![Image](https://github.com/user-attachments/assets/a717b69b-4db4-436a-9080-a2079d3a9101)
+
+## Evaluacion FinUp
+
+<img width="1750" height="314" alt="image" src="https://github.com/user-attachments/assets/fcd42fbd-0bad-4d4f-a000-7bb628cae873" />
+
