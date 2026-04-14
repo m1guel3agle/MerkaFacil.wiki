@@ -69,3 +69,29 @@
 | Miguel | Present Delivery 2 with all the requirements | Correct component diagram | Correct all mistakes given in the Delivery 2 and start planning Sprint 3|
 | Samuel  |  | None |  | 
 | Juan Jose  | Finish correctly Delivery 2 and the application web works correctly | None | Planning Sprint 3 |
+
+## Weekly 10 – 26 Mar 2026
+
+| Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|--------|-----------------------------|-----------------------|-----------------------|
+| Miguel | Present Delivery 2 with all the requirements | Correct component diagram | Correct all mistakes given in the Delivery 2 and start planning Sprint 3|
+| Samuel  |  | None |  | 
+| Juan Jose  | Finish correctly Delivery 2 and the application web works correctly | None | Planning Sprint 3 |
+
+## Weekly 11 – 2 Apr 2026
+
+| Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|--------|-----------------------------|-----------------------|-----------------------|
+| Miguel | Present Delivery 2 with all the requirements | Correct component diagram | Correct all mistakes given in the Delivery 2 and start planning Sprint 3|
+| Samuel  |  | None |  | 
+| Juan Jose  | Finish correctly Delivery 2 and the application web works correctly | None | Planning Sprint 3 |
+
+## Weekly 12 – 9 Abr 2026
+
+| Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|--------|-----------------------------|-----------------------|-----------------------|
+| Miguel | Present Delivery 2 with all the requirements | Correct component diagram | Correct all mistakes given in the Delivery 2 and start planning Sprint 3|
+| Samuel  |  | None |  | 
+| Juan Jose  | Finish correctly Delivery 2 and the application web works correctly | None | Planning Sprint 3 |
+
+
