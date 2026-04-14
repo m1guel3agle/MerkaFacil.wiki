@@ -84,14 +84,14 @@
 |--------|-----------------------------|-----------------------|-----------------------|
 | Miguel | Present Delivery 2 with all the requirements | Correct component diagram | Correct all mistakes given in the Delivery 2 and start planning Sprint 3|
 | Samuel  |  | None |  | 
-| Juan Jose  | Finish correctly Delivery 2 and the application web works correctly | None | Planning Sprint 3 |
+| Juan Jose  | Define which requirements we will do this sprint | None | Update the frontend of the website |
 
 ## Weekly 12 – 9 Abr 2026
 
 | Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------|-----------------------------|-----------------------|-----------------------|
-| Miguel | Present Delivery 2 with all the requirements | Correct component diagram | Correct all mistakes given in the Delivery 2 and start planning Sprint 3|
+| Miguel |  | None | Design logo and color palette of the website|
 | Samuel  |  | None |  | 
-| Juan Jose  | Finish correctly Delivery 2 and the application web works correctly | None | Planning Sprint 3 |
+| Juan Jose  |  | None | Change code lenguage and improve messages for the experience of user |
 
 
