@@ -142,7 +142,7 @@ Brief description.
 * External over HTTP: Bootstrap (UI) and Whatsapp (API).
 
 ### 1.2 Component Diagram
-<img width="1636" height="647" alt="image" src="https://github.com/user-attachments/assets/b4f24e49-772f-4476-befa-541ff05cb3d9" />
+<img width="989" height="579" alt="image" src="https://github.com/user-attachments/assets/282b8d19-8ce8-4c17-b85a-196ddddbeec5" />
 
 Requirements FR2, FR3, FR4, FR5, FR10, FR12, FR13, FR15, FR16, FR20, FR21, FR22, and FR23 are not included in the component diagram because they are not directly represented by functions in any views.py file. Some of them belong to persistence or model-level logic, some are related to admin or configuration behavior, and others are planned or partially implemented features that are not exposed through a dedicated view function.
 
