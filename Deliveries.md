@@ -142,7 +142,9 @@ Brief description.
 * External over HTTP: Bootstrap (UI) and Whatsapp (API).
 
 ### 1.2 Component Diagram
-<img width="1636" height="647" alt="image" src="https://github.com/user-attachments/assets/b4f24e49-772f-4476-befa-541ff05cb3d9" />Our component diagram includes our three main apps, which will fulfill most of the functional requirements we proposed. Our products app handles everything related to the items in the store; in views.py of this app, we have the function to view the product catalog. In our cart app, we handle all the logic used when adding, removing, and viewing the shopping cart. And in the core app, we handle all the main functions that we don't consider important to associate with anything else.
+<img width="1636" height="647" alt="image" src="https://github.com/user-attachments/assets/b4f24e49-772f-4476-befa-541ff05cb3d9" />
+
+Requirements FR2, FR3, FR4, FR5, FR10, FR12, FR13, FR15, FR16, FR20, FR21, FR22, and FR23 are not included in the component diagram because they are not directly represented by functions in any views.py file. Some of them belong to persistence or model-level logic, some are related to admin or configuration behavior, and others are planned or partially implemented features that are not exposed through a dedicated view function.
 
 ### 1.3 Data Model
 <img width="838" height="356" alt="image" src="https://github.com/user-attachments/assets/59346009-f30d-4713-a446-0bbb654a0883" />
