@@ -147,7 +147,7 @@ Brief description.
 Requirements FR2, FR3, FR4, FR5, FR10, FR12, FR13, FR15, FR16, FR20, FR21, FR22, and FR23 are not included in the component diagram because they are not directly represented by functions in any views.py file. Some of them belong to persistence or model-level logic, some are related to admin or configuration behavior, and others are planned or partially implemented features that are not exposed through a dedicated view function.
 
 ### 1.3 Data Model
-<img width="838" height="356" alt="image" src="https://github.com/user-attachments/assets/59346009-f30d-4713-a446-0bbb654a0883" />
+<img width="905" height="643" alt="image" src="https://github.com/user-attachments/assets/9f617d4d-e32b-4bf9-a9c7-f45609a39a5e" />
 
 Similarly, we manage three tables where all the information will be displayed. We have the user table, which will contain data for both administrators and customers, since both will have the same access on the site. However, only those with superuser privileges can access database information such as product prices, stock levels, user accounts, and the option to indicate whether the store is open or closed. We have the product table, which represents the products displayed on the screen, including stock levels, prices, and images. Finally, there's the order table, which helps us identify orders placed with the store in real time. Each person has a shopping cart, and the items in the cart will be included in an order.
 ## 2. Mockups
