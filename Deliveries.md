@@ -149,7 +149,10 @@ Requirements FR2, FR3, FR4, FR5, FR10, FR12, FR13, FR15, FR16, FR20, FR21, FR22,
 ### 1.3 Data Model
 <img width="905" height="643" alt="image" src="https://github.com/user-attachments/assets/9f617d4d-e32b-4bf9-a9c7-f45609a39a5e" />
 
-Similarly, we manage three tables where all the information will be displayed. We have the user table, which will contain data for both administrators and customers, since both will have the same access on the site. However, only those with superuser privileges can access database information such as product prices, stock levels, user accounts, and the option to indicate whether the store is open or closed. We have the product table, which represents the products displayed on the screen, including stock levels, prices, and images. Finally, there's the order table, which helps us identify orders placed with the store in real time. Each person has a shopping cart, and the items in the cart will be included in an order.
+This data model represents the main entities of the MerkaFacil system. User stores customer account information, Product represents the items available in the catalog, and StoreConfig keeps the store status, such as whether it is open or closed.
+
+Order stores each purchase made by a user, while OrderItem contains the individual products included in that order. In this way, one user can have many orders, and one order can contain many order items, which allows the system to keep the purchase history and the details of each requested product.
+
 ## 2. Mockups
 ### Carrito de compras
 
