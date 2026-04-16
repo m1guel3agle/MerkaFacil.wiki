@@ -59,7 +59,7 @@
 | Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------|-----------------------------|-----------------------|-----------------------|
 | Miguel | Complete all the Delivery 2 and correct some mistakes of the code  | The cart doesn't appear when someone add a product | Practice to present in class the delivery 2 |
-| Samuel  |  | None |  |
+| Samuel  | Complete the second delivery | None | Start with third sprint |
 | Juan Jose  | Finish correctly Delivery 2 and the application web works correctly | None | Planning Sprint 3 |
 
 ## Weekly 9 – 19 Mar 2026
@@ -67,7 +67,7 @@
 | Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------|-----------------------------|-----------------------|-----------------------|
 | Miguel | Present Delivery 2 with all the requirements | None | Correct all mistakes given in the Delivery 2 and start planning Sprint 3|
-| Samuel  |  | None |  | 
+| Samuel  | Predentation of delivery 2 | Some mistakes in diagrams | Start with the sprint  3| 
 | Juan Jose  | Finish correctly Delivery 2 and the application web works correctly | None | Planning Sprint 3 |
 
 ## Weekly 10 – 26 Mar 2026
@@ -75,7 +75,7 @@
 | Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------|-----------------------------|-----------------------|-----------------------|
 | Miguel | Look what we need to correct for the Sprint 3 | None| View what requirements we will implement |
-| Samuel  |  | None |  | 
+| Samuel  | Corrections of mistakes of sprint 2 | None | requierements for this new sprint | 
 | Juan Jose  | Planning Sprint 3 | None | Start correcting diagrams |
 
 ## Weekly 11 – 2 Apr 2026
