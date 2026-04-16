@@ -66,7 +66,7 @@
 
 | Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------|-----------------------------|-----------------------|-----------------------|
-| Miguel | Present Delivery 2 with all the requirements | Correct component diagram | Correct all mistakes given in the Delivery 2 and start planning Sprint 3|
+| Miguel | Present Delivery 2 with all the requirements | None | Correct all mistakes given in the Delivery 2 and start planning Sprint 3|
 | Samuel  |  | None |  | 
 | Juan Jose  | Finish correctly Delivery 2 and the application web works correctly | None | Planning Sprint 3 |
 
@@ -74,15 +74,15 @@
 
 | Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------|-----------------------------|-----------------------|-----------------------|
-| Miguel | Present Delivery 2 with all the requirements | Correct component diagram | Correct all mistakes given in the Delivery 2 and start planning Sprint 3|
+| Miguel | Look what we need to correct for the Sprint 3 | None| View what requirements we will implement |
 | Samuel  |  | None |  | 
-| Juan Jose  | Finish correctly Delivery 2 and the application web works correctly | None | Planning Sprint 3 |
+| Juan Jose  | Planning Sprint 3 | None | Start correcting diagrams |
 
 ## Weekly 11 – 2 Apr 2026
 
 | Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------|-----------------------------|-----------------------|-----------------------|
-| Miguel | Present Delivery 2 with all the requirements | Correct component diagram | Correct all mistakes given in the Delivery 2 and start planning Sprint 3|
+| Miguel | Lerning how implement the FR23 | Correct component diagram | Start the reprospecetive of delivery 3|
 | Samuel  |  | None |  | 
 | Juan Jose  | Define which requirements we will do this sprint | None | Update the frontend of the website |
 
@@ -90,8 +90,16 @@
 
 | Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------|-----------------------------|-----------------------|-----------------------|
-| Miguel |  | None | Design logo and color palette of the website|
+| Miguel | Have everything right  | None | Design logo and color palette of the website|
 | Samuel  |  | None |  | 
-| Juan Jose  |  | None | Change code lenguage and improve messages for the experience of user |
+| Juan Jose  | Correct some errors of interface | None | Change code lenguage and improve messages for the experience of user |
+
+## Weekly 13 – 16 Abr 2026
+
+| Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|--------|-----------------------------|-----------------------|-----------------------|
+| Miguel | Design interface  | None | Make reviews of each product|
+| Samuel  |  | None |  | 
+| Juan Jose  | Have all the corrections for delivery 2 | None | Complete the delivery 3  |
 
 
