@@ -71,3 +71,11 @@ Actualmente, el proyecto se encuentra en fase de desarrollo. Ya hemos venido imp
 
 <img width="1750" height="314" alt="image" src="https://github.com/user-attachments/assets/fcd42fbd-0bad-4d4f-a000-7bb628cae873" />
 
+## Logo and Slogan
+
+<img width="717" height="578" alt="image" src="https://github.com/user-attachments/assets/898e7e6e-0952-42c8-a250-7022e4a3b1b2" />
+
+## Color Palette
+
+<img width="318" height="171" alt="image" src="https://github.com/user-attachments/assets/6b224451-0bd2-456a-9b73-d399964e2de0" />
+
