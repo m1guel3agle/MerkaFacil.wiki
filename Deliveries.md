@@ -206,11 +206,11 @@ Order stores each purchase made by a user, while OrderItem contains the individu
 
 <img width="693" height="573" alt="image" src="https://github.com/user-attachments/assets/da01f292-46b5-437c-bcbd-e74497cc0804" />
 
-### 3. Repository
+## 3. Repository
 
-### 4. Video
+## 4. Video
 
-### 5. Project Management 
+## 5. Project Management 
 
 ## 5.1 Backlog
 
@@ -218,6 +218,6 @@ Order stores each purchase made by a user, while OrderItem contains the individu
 
 ## 5.3Retrospective
 
-### 6. Sprint Review
+## 6. Sprint Review
 
 
