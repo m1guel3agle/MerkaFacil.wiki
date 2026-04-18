@@ -239,6 +239,7 @@ Order stores each purchase made by a user, while OrderItem contains the individu
 * Name: MerkaFácil
 * Slogan: Del Barrio Pa' Tu Casa
 * Color Palette: 
+<img width="318" height="171" alt="image" src="https://github.com/user-attachments/assets/26c8c321-fa3b-45e5-b5ff-870deafdd445" />
 
 
 ## 3. Repository
