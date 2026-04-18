@@ -212,6 +212,10 @@ Brief description.
 ### 1.2 Component Diagram 
 <img width="860" height="571" alt="image" src="https://github.com/user-attachments/assets/efbbf2e3-ac24-4ed8-9392-3a926787cb4a" />
 
+In the component diagram, all functions previously defined in each application's views.py have now been implemented. Dependencies between components are represented using dashed lines. Furthermore, we included the requirements that were missing in Delivery 2, as well as those developed during Sprint 3.
+
+Requirements FR2, FR3, FR4, FR5, FR10, FR12, FR13, FR15, FR16, FR20, FR21, FR22, and FR23 are not included in the component diagram because they are not directly represented by functions in any views.py file. Some of them belong to persistence or model-level logic, some are related to admin or configuration behavior, and others are planned or partially implemented features that are not exposed through a dedicated view function.
+
 ### 1.3 Data Model
 <img width="905" height="643" alt="image" src="https://github.com/user-attachments/assets/12fa57e6-ba98-46ec-91ae-4de2f18b030f" />
 
