@@ -227,6 +227,11 @@ Order stores each purchase made by a user, while OrderItem contains the individu
 
 ### 2. Corporate Image
 
+<img width="1600" height="767" alt="image" src="https://github.com/user-attachments/assets/509a09ec-e40a-4ef4-9af3-5b45a2b2222f" />
+<img width="1600" height="764" alt="image" src="https://github.com/user-attachments/assets/c0bdb375-540d-43c2-8d13-6482416a90ce" />
+<img width="1600" height="767" alt="image" src="https://github.com/user-attachments/assets/3e2b975c-11e4-4aca-a7a1-dbec576bcc2e" />
+
+# Logo and Slogan
 <img width="693" height="573" alt="image" src="https://github.com/user-attachments/assets/da01f292-46b5-437c-bcbd-e74497cc0804" />
 
 ## 3. Repository
