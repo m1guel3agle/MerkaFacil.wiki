@@ -197,6 +197,16 @@ Order stores each purchase made by a user, while OrderItem contains the individu
 ### 1.1 Deployment Diagram
 <img width="1335" height="625" alt="image" src="https://github.com/user-attachments/assets/4525dd20-6086-4cb7-9991-08eeba363aa6" />
 
+Brief description.
+
+Users on PC access the app via HTTP.
+The Django project runs on a Linux VM (GCP).
+OS tools: Python, pip, git.
+Project deps from requirements.txt: Django, Stripe, matplotlib.
+Apps: productos, carrito, core.
+DB: SQLite3.
+External over HTTP: Bootstrap (UI) and Whatsapp (API).
+
 ### 1.2 Component Diagram 
 <img width="860" height="571" alt="image" src="https://github.com/user-attachments/assets/efbbf2e3-ac24-4ed8-9392-3a926787cb4a" />
 
