@@ -221,6 +221,10 @@ Requirements FR2, FR3, FR4, FR5, FR10, FR12, FR13, FR15, FR16, FR20, FR21, FR22,
 
 In the data model, all database tables available in the /admin interface are now fully represented. The tables, which were previously named in Spanish, have been standardized to English—namely Products, User, and Order—and two additional tables, OrderItem and StoreConfig, have been added.
 
+This data model represents the main entities of the MerkaFacil system. User stores customer account information, Product represents the items available in the catalog, and StoreConfig keeps the store status, such as whether it is open or closed.
+
+Order stores each purchase made by a user, while OrderItem contains the individual products included in that order. In this way, one user can have many orders, and one order can contain many order items, which allows the system to keep the purchase history and the details of each requested product.
+
 ### 2. Corporate Image
 
 <img width="693" height="573" alt="image" src="https://github.com/user-attachments/assets/da01f292-46b5-437c-bcbd-e74497cc0804" />
