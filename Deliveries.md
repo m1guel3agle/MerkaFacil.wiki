@@ -187,3 +187,12 @@ Order stores each purchase made by a user, while OrderItem contains the individu
 
 [--](url) https://github.com/m1guel3agle/MerkaFacil/wiki/Weeklies
 
+</details>
+
+<details>
+<summary><strong>Deliverable 3: MPV</strong></summary>
+
+# Deliverable 3 - MVP
+## 1. Architecture & Data
+### 1.1 Deployment Diagram
+
