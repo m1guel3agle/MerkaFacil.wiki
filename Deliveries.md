@@ -243,9 +243,15 @@ Order stores each purchase made by a user, while OrderItem contains the individu
 
 
 ## 3. Repository
+What we updated for MVP:
+* Commits from both members with clear messages (features, fixes, docs).
+* requirements.txt includes baseline libs needed to run locally: Django 5, Pillow 
+* README.md has quick start (venv, install, migrate, run) and project structure.
+
+Run instructions (from README): clone → create venv → pip install -r requirements.txt → python manage.py migrate → python manage.py runserver → open http://127.0.0.1:8000/.
 
 ## 4. Video
-
+[Video](url) https://www.youtube.com/watch?v=UTUnXuwwPYo
 ## 5. Project Management 
 
 ### 5.1 Backlog
