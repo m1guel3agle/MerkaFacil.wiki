@@ -219,6 +219,8 @@ Requirements FR2, FR3, FR4, FR5, FR10, FR12, FR13, FR15, FR16, FR20, FR21, FR22,
 ### 1.3 Data Model
 <img width="905" height="643" alt="image" src="https://github.com/user-attachments/assets/12fa57e6-ba98-46ec-91ae-4de2f18b030f" />
 
+In the data model, all database tables available in the /admin interface are now fully represented. The tables, which were previously named in Spanish, have been standardized to English—namely Products, User, and Order—and two additional tables, OrderItem and StoreConfig, have been added.
+
 ### 2. Corporate Image
 
 <img width="693" height="573" alt="image" src="https://github.com/user-attachments/assets/da01f292-46b5-437c-bcbd-e74497cc0804" />
