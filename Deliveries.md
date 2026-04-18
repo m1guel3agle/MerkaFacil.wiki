@@ -194,12 +194,12 @@ Order stores each purchase made by a user, while OrderItem contains the individu
 
 # Deliverable 3 - MVP
 ### 1. Architecture & Data
-## 1.1 Deployment Diagram
+### 1.1 Deployment Diagram
 
-## 1.2 Component Diagram 
+### 1.2 Component Diagram 
 <img width="860" height="571" alt="image" src="https://github.com/user-attachments/assets/efbbf2e3-ac24-4ed8-9392-3a926787cb4a" />
 
-## 1.3 Data Model
+### 1.3 Data Model
 <img width="905" height="643" alt="image" src="https://github.com/user-attachments/assets/12fa57e6-ba98-46ec-91ae-4de2f18b030f" />
 
 ### 2. Corporate Image
