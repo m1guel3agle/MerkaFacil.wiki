@@ -200,4 +200,24 @@ Order stores each purchase made by a user, while OrderItem contains the individu
 <img width="860" height="571" alt="image" src="https://github.com/user-attachments/assets/efbbf2e3-ac24-4ed8-9392-3a926787cb4a" />
 
 ## 1.3 Data Model
+<img width="905" height="643" alt="image" src="https://github.com/user-attachments/assets/12fa57e6-ba98-46ec-91ae-4de2f18b030f" />
+
+### 2. Corporate Image
+
+<img width="693" height="573" alt="image" src="https://github.com/user-attachments/assets/da01f292-46b5-437c-bcbd-e74497cc0804" />
+
+### 3. Repository
+
+### 4. Video
+
+### 5. Project Management 
+
+## 5.1 Backlog
+
+## 5.2 Weekly Meetings 
+
+## 5.3Retrospective
+
+### 6. Sprint Review
+
 
