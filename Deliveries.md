@@ -230,9 +230,16 @@ Order stores each purchase made by a user, while OrderItem contains the individu
 <img width="1600" height="767" alt="image" src="https://github.com/user-attachments/assets/509a09ec-e40a-4ef4-9af3-5b45a2b2222f" />
 <img width="1600" height="764" alt="image" src="https://github.com/user-attachments/assets/c0bdb375-540d-43c2-8d13-6482416a90ce" />
 <img width="1600" height="767" alt="image" src="https://github.com/user-attachments/assets/3e2b975c-11e4-4aca-a7a1-dbec576bcc2e" />
+<img width="1600" height="767" alt="image" src="https://github.com/user-attachments/assets/3816783b-fbec-4ef4-881a-4a3d1c8f48fe" />
+<img width="1600" height="765" alt="image" src="https://github.com/user-attachments/assets/bb3dac98-ce74-4e88-ba1c-fef955e36032" />
 
-# Logo and Slogan
+### Logo and Slogan
 <img width="693" height="573" alt="image" src="https://github.com/user-attachments/assets/da01f292-46b5-437c-bcbd-e74497cc0804" />
+
+* Name: MerkaFácil
+* Slogan: Del Barrio Pa' Tu Casa
+* Color Palette: 
+
 
 ## 3. Repository
 
