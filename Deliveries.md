@@ -254,12 +254,9 @@ Run instructions (from README): clone → create venv → pip install -r require
 [Video](url) https://www.youtube.com/watch?v=UTUnXuwwPYo
 ## 5. Project Management 
 
-### 5.1 Backlog
+## Retrospective
 
-### 5.2 Weekly Meetings 
-
-### 5.3Retrospective
-
-## 6. Sprint Review
-
+* Continue: Expand the database by adding more products and enhance the orders and order management processes to improve overall system functionality.
+* Start: Develop a category-based product filtering system, allow users to submit product reviews, and enhance product detail pages by including comprehensive specifications for each item.
+* Stop: The user interface and overall front-end have been optimized for usability and intuitiveness, with the goal of providing a seamless user experience and preventing users from getting lost within extensive content.
 
