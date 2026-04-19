@@ -82,7 +82,7 @@
 
 | Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------|-----------------------------|-----------------------|-----------------------|
-| Miguel | Lerning how implement the FR23 | Correct component diagram | Start the reprospecetive of delivery 3|
+| Miguel | Lerning how implement the FR22 | Correct component diagram | Start the reprospecetive of delivery 3|
 | Samuel  |  | None |  | 
 | Juan Jose  | Define which requirements we will do this sprint | None | Update the frontend of the website |
 
@@ -98,7 +98,7 @@
 
 | Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------|-----------------------------|-----------------------|-----------------------|
-| Miguel | Design interface  | None | Make reviews of each product|
+| Miguel | Design interface  | None | Implement order cancellation functionality for orders placed within the last two minutes.|
 | Samuel  |  | None |  | 
 | Juan Jose  | Have all the corrections for delivery 2 | None | Complete the delivery 3  |
 
