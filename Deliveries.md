@@ -260,3 +260,42 @@ Run instructions (from README): clone → create venv → pip install -r require
 * Start: Develop a category-based product filtering system, allow users to submit product reviews, and enhance product detail pages by including comprehensive specifications for each item.
 * Stop: The user interface and overall front-end have been optimized for usability and intuitiveness, with the goal of providing a seamless user experience and preventing users from getting lost within extensive content.
 
+<details>
+<summary><strong>Deliverable 4: PMV + Documentation</strong></summary>
+
+# Deliverable 4 - PMV + Documentation
+
+## 1. Project requirements
+
+| Identifier | Requirement Description | Developed (Yes / No) | Sprint |
+|------------|--------------------------|-----------------------|--------|
+| FR1 | THE Merkafacil system SHALL PROVIDE the user WITH THE ABILITY TO display a digital catalog within 1 second | Yes | 1 |
+| FR2 | IF a user creates an account THEN THE Merkafacil system SHOULD store the their username | Yes | 1 |
+| FR3 | WHILE the user is browsing the digital store catalog THE Merkafacil system SHALL PROVIDE the user WITH THE ABILITY TO watch in real-time product availability information | Yes | 1 |
+| FR4 | IF the store has the delivery option THEN THE Merkafacil system SHOULD PROVIDE the user WITH THE ABILITY TO choose BETWEEN store pickup AND delivery | Yes | 3 |
+| FR5 | IF the store has different payment options THEN THE Merkafacil system SHOULD PROVIDE the user WITH THE ABILITY TO choose BETWEEN cash AND credit card | Yes | 3 |
+| FR6 | THE Merkafacil system COULD provide the user with a digital receipt | Yes | 2 |
+| FR7 | WHILE the user waits for the order THE Merkafacil system SHOULD give the order status | Yes | 3 |
+| FR8 | THE Merkafacil system SHALL PROVIDE the user WITH THE ABILITY TO log into the system using valid credentials | Yes | 2 |
+| FR9 | THE Merkafacil system SHALL PROVIDE the user WITH THE ABILITY TO create a new account by providing required personal information such as name, email, and password | Yes | 2 |
+| FR10 | IF new orders are placed in the digital store THEN THE Merkafacil system SHALL allow the cashier to view incoming orders | Yes | 2 |
+| FR11 | THE Merkafacil system SHALL PROVIDE the user WITH THE ABILITY TO securely log out of the system, terminating the current session | Yes | 2 |
+| FR12 | THE Merkafacil system SHOULD PROVIDE the client WITH THE ABILITY TO request delivery within 2 minutes | Yes | 1 |
+| FR13 | THE Merkafacil system SHALL PROVIDE the administrator WITH THE ABILITY TO edit product prices | Yes | 1 |
+| FR14 | THE Merkafacil system SHALL PROVIDE the user WITH THE ABILITY TO request an order to the store | Yes | 2 |
+| FR15 | THE Merkafacil system SHALL PROVIDE the administrator WITH THE ABILITY TO create a new product | Yes | 1 |
+| FR16 | THE Merkafacil system SHALL connect the database of the store | Yes | 1 |
+| FR17 | THE Merkafacil system SHALL PROVIDE the users WITH THE ABILITY TO create a shopping cart | Yes | 2 |
+| FR18 | THE Merkafacil system SHALL PROVIDE the users WITH THE ABILITY TO add products from the shopping cart | Yes | 2 |
+| FR19 | THE Merkafacil system SHALL PROVIDE the users WITH THE ABILITY TO delete products from the shopping cart | Yes | 2 |
+| FR20 | THE Merkafacil system SHALL see if the product is enabled at that moment | Yes | 2 |
+| FR21 | THE Merkafacil system SHALL show the state of the store (Open or Closed) | Yes | 2 |
+| FR22 | IF the user no longer wants the order THEN THE Merkafacil system COULD cancel the order IF AND ONLY IF less than 2 minutes have passed | Yes | 3 |
+| FR23 | THE Merkafacil system COULD show a description of each product | Yes | 4 |
+| FR24 | THE Merkafacil system SHOULD PROVIDE a visually improved home page with a clean, organized, and user-friendly interface | Yes | 3 |
+| FR25 | The Merkafacil system should have an about page, where it tell information about the working group | Yes | 3 |
+| FR26 | IF the user chooses to clear the shopping cart THEN THE Merkafacil system SHALL remove all products from the cart in a single action | Yes | 3 |
+| FR27 | IF the user removes a single unit of a product from the cart THEN THE Merkafacil system SHALL update the product quantity accordingly without removing the entire product entry | Yes | 3 |
+| FR28 | WHEN the user interacts with the system (e.g., adds or removes products from the cart) THEN THE Merkafacil system SHALL PROVIDE real-time feedback messages indicating the status of the action | Yes | 2 |
+| FR29 | IF the user is an admin THEN THE Merkafacil system SHOULD PROVIDE the admin WITH THE ABILITY TO access to admin directly from home | Yes | 4 |
+| FR30 | The MerkaFácil system COULD add a product to the user's favorites. | Yes | 4 |
