@@ -260,6 +260,7 @@ Run instructions (from README): clone → create venv → pip install -r require
 * Start: Develop a category-based product filtering system, allow users to submit product reviews, and enhance product detail pages by including comprehensive specifications for each item.
 * Stop: The user interface and overall front-end have been optimized for usability and intuitiveness, with the goal of providing a seamless user experience and preventing users from getting lost within extensive content.
 
+</details>
 <details>
 <summary><strong>Deliverable 4: PMV + Documentation</strong></summary>
 
