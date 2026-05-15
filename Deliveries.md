@@ -299,3 +299,5 @@ Run instructions (from README): clone → create venv → pip install -r require
 | FR28 | WHEN the user interacts with the system (e.g., adds or removes products from the cart) THEN THE Merkafacil system SHALL PROVIDE real-time feedback messages indicating the status of the action | Yes | 2 |
 | FR29 | IF the user is an admin THEN THE Merkafacil system SHOULD PROVIDE the admin WITH THE ABILITY TO access to admin directly from home | Yes | 4 |
 | FR30 | The MerkaFácil system COULD add a product to the user's favorites. | Yes | 4 |
+
+</details>
