@@ -301,10 +301,13 @@ Run instructions (from README): clone → create venv → pip install -r require
 | FR29 | IF the user is an admin THEN THE Merkafacil system SHOULD PROVIDE the admin WITH THE ABILITY TO access to admin directly from home | Yes | 4 |
 | FR30 | The MerkaFácil system COULD add a product to the user's favorites. | Yes | 4 |
 
+## 2. System Design
+
 ## 2.1 Deployment Diagram
 <img width="1302" height="620" alt="image" src="https://github.com/user-attachments/assets/38f572fd-c91e-4057-8c30-692337a3c3c9" />
 
 The deployment diagram was updated to reflect the current architecture of the project. The main changes include: the server is now hosted on AWS instead of GCP, and access is available from both PC and Mobile devices (Windows/MacOS and Android/iOS). The diagram also corrects the app names to English (products, cart, core) and the database now includes five entities: User, Order, Product, OrderItem, and StoreConfig.
+
 Brief description:
 
 * Users on PC (Windows/MacOS) and Mobile (Android/iOS) access the app via HTTP through their browser.
