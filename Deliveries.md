@@ -330,26 +330,26 @@ Requirements FR2, FR3, FR4, FR5, FR10, FR12, FR13, FR15, FR16, FR20, FR21, FR22,
 
 ## 3 Usability analisis
 
-# Observaciones de Usabilidad del Sistema
+# System Usability Observations
 
-## Observaciones de Clientes
+## Client Observations
 
-| Aspecto Evaluado | Observación | Impacto | Acción de Mejora |
+| Evaluated Aspect | Observation | Impact | Improvement Action |
 |---|---|---|---|
-| Login y Registro | Se evidencia un fácil uso del sistema de login y registro. | Positivo | Mantener la estructura actual del proceso de autenticación y conservar la simplicidad de la interfaz. |
-| Vista de Productos | Se evidencia un uso fácil e intuitivo de la vista de productos. | Positivo | Optimizar el diseño visual y agregar filtros o categorías para mejorar aún más la experiencia del usuario. |
-| Gestión de Órdenes | Se evidencia un fácil manejo de órdenes, elección de tipo de pago y tipo de entrega. | Positivo | Implementar mensajes de confirmación y seguimiento de pedidos para mejorar la claridad del proceso. |
+| Login and Registration | Easy use of the login and registration system is evident. | Positive | Maintain the current authentication process structure and preserve the simplicity of the interface. |
+| Product View | Easy and intuitive use of the product view is evident. | Positive | Optimize the visual design and add filters or categories to further improve the user experience. |
+| Order Management | Easy handling of orders, payment method selection, and delivery type selection is evident. | Positive | Implement confirmation and order tracking messages to improve process clarity. |
 
 ---
 
-## Observaciones de Administradores
+## Administrator Observations
 
-| Aspecto Evaluado | Observación | Impacto | Acción de Mejora |
+| Evaluated Aspect | Observation | Impact | Improvement Action |
 |---|---|---|---|
-| Registro y Login | Se evidencia un uso intuitivo para registrarse y logearse. | Positivo | Mantener la estructura actual y reforzar medidas de seguridad en autenticación. |
-| Panel Administrativo | Se evidencia que el usuario administrador presenta problemas al momento de entender las tablas dentro del panel administrativo. | Negativo | Rediseñar las tablas utilizando nombres más descriptivos, colores diferenciadores y mejor organización visual. |
-| Gestión de Productos | Se evidenció un buen manejo de la base de datos de los productos. | Positivo | Continuar optimizando la administración de productos y agregar validaciones automáticas para evitar errores de ingreso. |
-| Gestión de Órdenes | Se evidenció un uso intuitivo para visualizar las órdenes recibidas, aunque existe cierta confusión respecto al estado de estas. | Moderado | Implementar etiquetas visuales, colores o íconos para diferenciar claramente los estados de las órdenes. |
+| Registration and Login | An intuitive experience for registration and login is evident. | Positive | Maintain the current structure and reinforce authentication security measures. |
+| Administrative Panel | It is evident that the administrator user experiences difficulties understanding the tables within the administrative panel. | Negative | Redesign the tables using more descriptive names, distinguishing colors, and improved visual organization. |
+| Product Management | Good handling of the product database was observed. | Positive | Continue optimizing product management and add automatic validations to prevent input errors. |
+| Order Management | An intuitive experience for viewing received orders was observed, although there is some confusion regarding their status. | Moderate | Implement visual labels, colors, or icons to clearly differentiate order statuses. |
 
 ## 4. Repository 
 [Repository](https://github.com/m1guel3agle/MerkaFacil)
