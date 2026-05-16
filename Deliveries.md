@@ -351,6 +351,13 @@ Requirements FR2, FR3, FR4, FR5, FR10, FR12, FR13, FR15, FR16, FR20, FR21, FR22,
 | Gestión de Productos | Se evidenció un buen manejo de la base de datos de los productos. | Positivo | Continuar optimizando la administración de productos y agregar validaciones automáticas para evitar errores de ingreso. |
 | Gestión de Órdenes | Se evidenció un uso intuitivo para visualizar las órdenes recibidas, aunque existe cierta confusión respecto al estado de estas. | Moderado | Implementar etiquetas visuales, colores o íconos para diferenciar claramente los estados de las órdenes. |
 
+## 4. Repository 
+[Repository](https://github.com/m1guel3agle/MerkaFacil)
+
+## 5. Video 
+
+## 6. Project Management 
+
 
 
 </details>
