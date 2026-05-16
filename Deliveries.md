@@ -357,7 +357,10 @@ Requirements FR2, FR3, FR4, FR5, FR10, FR12, FR13, FR15, FR16, FR20, FR21, FR22,
 ## 5. Video 
 
 ## 6. Project Management 
+## Retrospective
 
-
+* Continue: Expand the database by adding more products and enhance the orders and order management processes to improve overall system functionality.
+* Start: Develop a category-based product filtering system, allow users to submit product reviews, and enhance product detail pages by including comprehensive specifications for each item.
+* Stop: The user interface and overall front-end have been optimized for usability and intuitiveness, with the goal of providing a seamless user experience and preventing users from getting lost within extensive content.
 
 </details>
