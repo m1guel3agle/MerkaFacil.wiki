@@ -301,4 +301,39 @@ Run instructions (from README): clone → create venv → pip install -r require
 | FR29 | IF the user is an admin THEN THE Merkafacil system SHOULD PROVIDE the admin WITH THE ABILITY TO access to admin directly from home | Yes | 4 |
 | FR30 | The MerkaFácil system COULD add a product to the user's favorites. | Yes | 4 |
 
+## 2.2 Component diagram
+<img width="1008" height="661" alt="image" src="https://github.com/user-attachments/assets/d7545aac-6fb4-4a21-b10a-fb3cc9f1b040" />
+
+In the component diagram, all functions previously defined in each application's views.py have now been implemented. Dependencies between components are represented using dashed lines. Furthermore, we included the requirements that were missing in Delivery 2, as well as those developed during Sprint 3.
+
+Requirements FR2, FR3, FR4, FR5, FR10, FR12, FR13, FR15, FR16, FR20, FR21, FR22, and FR23 are not included in the component diagram because they are not directly represented by functions in any views.py file. Some of them belong to persistence or model-level logic, some are related to admin or configuration behavior, and others are planned or partially implemented features that are not exposed through a dedicated view function.
+
+## 2.3 Data model
+<img width="918" height="658" alt="image" src="https://github.com/user-attachments/assets/1ed36909-1834-4b3e-996d-d261a9119d7a" />
+
+## 3 Usability analisis
+
+# Observaciones de Usabilidad del Sistema
+
+## Observaciones de Clientes
+
+| Aspecto Evaluado | Observación | Impacto | Acción de Mejora |
+|---|---|---|---|
+| Login y Registro | Se evidencia un fácil uso del sistema de login y registro. | Positivo | Mantener la estructura actual del proceso de autenticación y conservar la simplicidad de la interfaz. |
+| Vista de Productos | Se evidencia un uso fácil e intuitivo de la vista de productos. | Positivo | Optimizar el diseño visual y agregar filtros o categorías para mejorar aún más la experiencia del usuario. |
+| Gestión de Órdenes | Se evidencia un fácil manejo de órdenes, elección de tipo de pago y tipo de entrega. | Positivo | Implementar mensajes de confirmación y seguimiento de pedidos para mejorar la claridad del proceso. |
+
+---
+
+## Observaciones de Administradores
+
+| Aspecto Evaluado | Observación | Impacto | Acción de Mejora |
+|---|---|---|---|
+| Registro y Login | Se evidencia un uso intuitivo para registrarse y logearse. | Positivo | Mantener la estructura actual y reforzar medidas de seguridad en autenticación. |
+| Panel Administrativo | Se evidencia que el usuario administrador presenta problemas al momento de entender las tablas dentro del panel administrativo. | Negativo | Rediseñar las tablas utilizando nombres más descriptivos, colores diferenciadores y mejor organización visual. |
+| Gestión de Productos | Se evidenció un buen manejo de la base de datos de los productos. | Positivo | Continuar optimizando la administración de productos y agregar validaciones automáticas para evitar errores de ingreso. |
+| Gestión de Órdenes | Se evidenció un uso intuitivo para visualizar las órdenes recibidas, aunque existe cierta confusión respecto al estado de estas. | Moderado | Implementar etiquetas visuales, colores o íconos para diferenciar claramente los estados de las órdenes. |
+
+
+
 </details>
