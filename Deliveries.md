@@ -301,6 +301,10 @@ Run instructions (from README): clone → create venv → pip install -r require
 | FR29 | IF the user is an admin THEN THE Merkafacil system SHOULD PROVIDE the admin WITH THE ABILITY TO access to admin directly from home | Yes | 4 |
 | FR30 | The MerkaFácil system COULD add a product to the user's favorites. | Yes | 4 |
 
+## 2.1 Deployment Diagram
+<img width="1302" height="620" alt="image" src="https://github.com/user-attachments/assets/38f572fd-c91e-4057-8c30-692337a3c3c9" />
+
+
 ## 2.2 Component diagram
 <img width="1008" height="661" alt="image" src="https://github.com/user-attachments/assets/d7545aac-6fb4-4a21-b10a-fb3cc9f1b040" />
 
