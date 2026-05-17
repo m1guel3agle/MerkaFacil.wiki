@@ -356,6 +356,8 @@ Requirements FR2, FR3, FR4, FR5, FR10, FR12, FR13, FR15, FR16, FR20, FR21, FR22,
 
 ## 5. Video 
 
+[text](https://youtu.be/gWCxjW9Rp04?si=xBm6HVk8lmLICxiT)
+
 ## 6. Project Management 
 ## Retrospective
 
