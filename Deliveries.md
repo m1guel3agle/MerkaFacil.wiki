@@ -319,8 +319,7 @@ Brief description:
 1. External connection over HTTP: Bootstrap Server (UI styling).
 
 ## 2.2 Component diagram
-<img width="1008" height="661" alt="image" src="https://github.com/user-attachments/assets/d7545aac-6fb4-4a21-b10a-fb3cc9f1b040" />
-
+<img width="920" height="617" alt="image" src="https://github.com/user-attachments/assets/ae6000f0-395b-4871-89be-d705acbaf24b" />
 In the component diagram, all functions previously defined in each application's views.py have now been implemented. Dependencies between components are represented using dashed lines. Furthermore, we included the requirements that were missing in Delivery 2, as well as those developed during Sprint 3.
 
 Requirements FR2, FR3, FR4, FR5, FR10, FR12, FR13, FR15, FR16, FR20, FR21, FR22, and FR23 are not included in the component diagram because they are not directly represented by functions in any views.py file. Some of them belong to persistence or model-level logic, some are related to admin or configuration behavior, and others are planned or partially implemented features that are not exposed through a dedicated view function.
