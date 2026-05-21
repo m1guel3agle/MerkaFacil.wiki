@@ -102,4 +102,44 @@
 | Samuel  |  | None |  | 
 | Juan Jose  | Have all the corrections for delivery 2 | None | Complete the delivery 3  |
 
+## Weekly 14 – 23 Apr 2026
+
+| Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|--------|-----------------------------|-----------------------|-----------------------|
+| Miguel | Implement the order cancellation functionality and improve the interface design | None | Test all functionalities and correct frontend details |
+| Samuel |  | None |  |
+| Juan Jose | Complete Delivery 3 and improve user experience messages | Some bugs in the shopping cart | Fix cart problems and improve backend performance |
+
+## Weekly 15 – 30 Apr 2026
+
+| Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|--------|-----------------------------|-----------------------|-----------------------|
+| Miguel | Correct frontend details and improve responsive design | None | Add validations for forms and orders |
+| Samuel |  | None |  |
+| Juan Jose | Fix bugs in the shopping cart and backend | Problems connecting some database models | Improve database relations and continue coding |
+
+## Weekly 16 – 7 May 2026
+
+| Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|--------|-----------------------------|-----------------------|-----------------------|
+| Miguel | Add validations for products and orders | None | Improve admin dashboard and product management |
+| Samuel |  | None |  |
+| Juan Jose | Improve database relations and optimize backend code | None | Implement better styles and improve navigation |
+
+## Weekly 17 – 14 May 2026
+
+| Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|--------|-----------------------------|-----------------------|-----------------------|
+| Miguel | Improve the admin dashboard and product management | None | Test all requirements for final delivery |
+| Samuel |  | None |  |
+| Juan Jose | Improve navigation and frontend styles | Some interface alignment problems | Correct interface details and optimize user experience |
+
+## Weekly 18 – 21 May 2026
+
+| Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|--------|-----------------------------|-----------------------|-----------------------|
+| Miguel | Test all functionalities and review the final requirements | None | Prepare the final version of the project |
+| Samuel |  | None |  |
+| Juan Jose | Correct interface details and improve user experience | None | Finish the final adjustments and upload the latest commits to Github |
+
 
